@@ -125,8 +125,3 @@ owns desktop actors, mode navigation, and layout. `bubble.js` renders the
 calendar, system menu, media, timer, and monitor views. The service modules
 handle MPRIS, Cinnamon calendar integration, notifications, system controls,
 and on-demand system monitoring.
-
-## License
-
-No license is currently specified. Add a `LICENSE` file before treating the
-project as open source or reusing its code.
