@@ -1,0 +1,333 @@
+{
+  "layout1": {
+    "type": "layout",
+    "pages": ["behavior", "clock", "system", "media", "timer", "monitor", "global-appearance"],
+    "behavior": {
+      "type": "page",
+      "title": "Behavior",
+      "sections": ["shortcuts", "layout", "hide"]
+    },
+    "clock": {
+      "type": "page",
+      "title": "Clock",
+      "sections": ["clock-mode"]
+    },
+    "system": {
+      "type": "page",
+      "title": "System",
+      "sections": ["system-mode"]
+    },
+    "media": {
+      "type": "page",
+      "title": "Media",
+      "sections": ["media-mode"]
+    },
+    "timer": {
+      "type": "page",
+      "title": "Timer",
+      "sections": ["timer-mode"]
+    },
+    "monitor": {
+      "type": "page",
+      "title": "System Monitor",
+      "sections": ["monitor-mode"]
+    },
+    "global-appearance": {
+      "type": "page",
+      "title": "Global appearance",
+      "sections": ["global-appearance-settings"]
+    },
+    "shortcuts": {
+      "type": "section",
+      "title": "Notch navigation",
+      "keys": ["previous-shortcut", "next-shortcut", "expand-shortcut", "cycle-windows-arrows"]
+    },
+    "hide": {
+      "type": "section",
+      "title": "Hide the notch",
+      "keys": ["hide-mode"]
+    },
+    "layout": {
+      "type": "section",
+      "title": "Bubble layout",
+      "keys": ["bubble-layout"]
+    },
+    "clock-mode": {
+      "type": "section",
+      "title": "Clock mode",
+      "keys": [
+        "compact-width-clock", "compact-height-clock", "expanded-width-clock", "expanded-height-clock",
+        "opaque-clock", "goto-clock-shortcut"
+      ]
+    },
+    "system-mode": {
+      "type": "section",
+      "title": "System mode",
+      "keys": [
+        "compact-width-system", "compact-height-system", "expanded-width-system", "expanded-height-system",
+        "opaque-system", "goto-system-shortcut", "goto-notifications-shortcut"
+      ]
+    },
+    "media-mode": {
+      "type": "section",
+      "title": "Media mode",
+      "keys": [
+        "compact-width-media", "compact-height-media", "expanded-width-media", "expanded-height-media",
+        "opaque-media", "media-character-limit", "media-snake-progress", "goto-media-shortcut"
+      ]
+    },
+    "timer-mode": {
+      "type": "section",
+      "title": "Timer mode",
+      "keys": ["timer-duration-minutes", "pomodoro-focus-minutes", "pomodoro-break-minutes", "pomodoro-long-break-minutes", "goto-timer-shortcut"]
+    },
+    "monitor-mode": {
+      "type": "section",
+      "title": "System Monitor",
+      "keys": ["goto-monitor-shortcut"]
+    },
+    "global-appearance-settings": {
+      "type": "section",
+      "title": "Shared appearance",
+      "keys": [
+        "compact-content-gap",
+        "collapsed-bubble-corner-radius",
+        "expanded-bubble-corner-radius"
+      ]
+    }
+  },
+  "previous-shortcut": {
+    "type": "keybinding",
+    "description": "Previous mode (Alt + Left)",
+    "default": "<Alt>Left"
+  },
+  "next-shortcut": {
+    "type": "keybinding",
+    "description": "Next mode (Alt + Right)",
+    "default": "<Alt>Right"
+  },
+  "expand-shortcut": {
+    "type": "keybinding",
+    "description": "Expand or collapse the notch",
+    "default": "Alt_L::Alt_R"
+  },
+  "goto-clock-shortcut": {
+    "type": "keybinding",
+    "description": "Go to Calendar (optional)",
+    "default": ""
+  },
+  "goto-system-shortcut": {
+    "type": "keybinding",
+    "description": "Go to System (optional)",
+    "default": ""
+  },
+  "goto-media-shortcut": {
+    "type": "keybinding",
+    "description": "Go to Media (optional)",
+    "default": ""
+  },
+  "goto-timer-shortcut": {
+    "type": "keybinding",
+    "description": "Go to Timer (optional)",
+    "default": ""
+  },
+  "timer-duration-minutes": { "type": "spinbutton", "description": "Default countdown duration", "default": 5, "min": 1, "max": 600, "step": 1, "units": "minutes" },
+  "pomodoro-focus-minutes": { "type": "spinbutton", "description": "Pomodoro focus interval", "default": 25, "min": 1, "max": 600, "step": 1, "units": "minutes" },
+  "pomodoro-break-minutes": { "type": "spinbutton", "description": "Pomodoro short break", "default": 5, "min": 1, "max": 120, "step": 1, "units": "minutes" },
+  "pomodoro-long-break-minutes": { "type": "spinbutton", "description": "Pomodoro long break", "default": 15, "min": 1, "max": 240, "step": 1, "units": "minutes" },
+  "goto-monitor-shortcut": {
+    "type": "keybinding",
+    "description": "Go to System Monitor (optional)",
+    "default": ""
+  },
+  "goto-notifications-shortcut": {
+    "type": "keybinding",
+    "description": "Open Notifications in the System menu (optional)",
+    "default": ""
+  },
+  "cycle-windows-arrows": {
+    "type": "switch",
+    "description": "Use the Windows key + Left/Right arrows to navigate between modes",
+    "default": false
+  },
+  "hide-mode": {
+    "type": "combobox",
+    "description": "When the notch is hidden",
+    "default": "autohide",
+    "options": {
+      "Always visible": "visible",
+      "Auto-hide": "autohide",
+      "Intelligent hide": "intellihide"
+    }
+  },
+  "bubble-layout": {
+    "type": "combobox",
+    "description": "Show modes in one combined bubble or separate bubbles",
+    "default": "combined",
+    "options": {
+      "Combined bubble": "combined",
+      "Separate bubbles": "individual"
+    }
+  },
+  "compact-width-clock": {
+    "type": "spinbutton",
+    "description": "Collapsed width - Calendar (pixels)",
+    "default": 100,
+    "min": 60,
+    "max": 340,
+    "step": 5,
+    "units": "pixels"
+  },
+  "compact-height-clock": {
+    "type": "spinbutton",
+    "description": "Collapsed height - Calendar (pixels)",
+    "default": 24,
+    "min": 20,
+    "max": 56,
+    "step": 2,
+    "units": "pixels"
+  },
+  "expanded-width-clock": {
+    "type": "spinbutton",
+    "description": "Expanded width - Calendar (pixels)",
+    "default": 430,
+    "min": 300,
+    "max": 680,
+    "step": 10,
+    "units": "pixels"
+  },
+  "expanded-height-clock": {
+    "type": "spinbutton",
+    "description": "Expanded height - Calendar (pixels)",
+    "default": 280,
+    "min": 180,
+    "max": 500,
+    "step": 10,
+    "units": "pixels"
+  },
+  "compact-width-system": {
+    "type": "spinbutton",
+    "description": "Collapsed width - System (pixels)",
+    "default": 100,
+    "min": 60,
+    "max": 340,
+    "step": 5,
+    "units": "pixels"
+  },
+  "compact-height-system": {
+    "type": "spinbutton",
+    "description": "Collapsed height - System (pixels)",
+    "default": 24,
+    "min": 20,
+    "max": 56,
+    "step": 2,
+    "units": "pixels"
+  },
+  "expanded-width-system": {
+    "type": "spinbutton",
+    "description": "Expanded width - System (pixels)",
+    "default": 430,
+    "min": 300,
+    "max": 680,
+    "step": 10,
+    "units": "pixels"
+  },
+  "expanded-height-system": {
+    "type": "spinbutton",
+    "description": "Expanded height - System (pixels)",
+    "default": 300,
+    "min": 180,
+    "max": 500,
+    "step": 10,
+    "units": "pixels"
+  },
+  "compact-width-media": {
+    "type": "spinbutton",
+    "description": "Minimum collapsed width - Media (pixels)",
+    "default": 100,
+    "min": 60,
+    "max": 340,
+    "step": 5,
+    "units": "pixels"
+  },
+  "compact-height-media": {
+    "type": "spinbutton",
+    "description": "Collapsed height - Media (pixels)",
+    "default": 24,
+    "min": 20,
+    "max": 56,
+    "step": 2,
+    "units": "pixels"
+  },
+  "expanded-width-media": {
+    "type": "spinbutton",
+    "description": "Expanded width - Media (pixels)",
+    "default": 430,
+    "min": 300,
+    "max": 680,
+    "step": 10,
+    "units": "pixels"
+  },
+  "expanded-height-media": {
+    "type": "spinbutton",
+    "description": "Expanded height - Media (pixels)",
+    "default": 240,
+    "min": 180,
+    "max": 500,
+    "step": 10,
+    "units": "pixels"
+  },
+  "compact-content-gap": {
+    "type": "spinbutton",
+    "description": "Spacing between content and the collapsed edge (pixels)",
+    "default": 7,
+    "min": 0,
+    "max": 24,
+    "step": 1,
+    "units": "pixels"
+  },
+  "media-character-limit": {
+    "type": "spinbutton",
+    "description": "Maximum characters in compact lyrics",
+    "default": 42,
+    "min": 12,
+    "max": 120,
+    "step": 2
+  },
+  "media-snake-progress": {
+    "type": "switch",
+    "description": "Snake animation on the media progress bar",
+    "default": false
+  },
+  "collapsed-bubble-corner-radius": {
+    "type": "spinbutton",
+    "description": "Roundness for collapsed bubbles and compact media artwork (0 = square, 32 = maximum)",
+    "default": 15,
+    "min": 0,
+    "max": 32,
+    "step": 1
+  },
+  "expanded-bubble-corner-radius": {
+    "type": "spinbutton",
+    "description": "Roundness for expanded bubbles and media artwork (0 = square, 32 = maximum)",
+    "default": 15,
+    "min": 0,
+    "max": 32,
+    "step": 1
+  },
+  "opaque-clock": {
+    "type": "switch",
+    "description": "Opaque/static background - Calendar",
+    "default": false
+  },
+  "opaque-system": {
+    "type": "switch",
+    "description": "Opaque/static background - System",
+    "default": false
+  },
+  "opaque-media": {
+    "type": "switch",
+    "description": "Opaque/static background - Media",
+    "default": false
+  }
+}

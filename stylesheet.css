@@ -1,0 +1,702 @@
+.dynnamon-notch {
+  color: #f5f5f7;
+  background-color: transparent;
+  border: 0;
+  padding: 0;
+  margin-top: 0;
+}
+
+.dynnamon-notch-shape,
+.dynnamon-edge-fade {
+  background-color: transparent;
+  border: 0;
+  padding: 0;
+}
+
+.dynnamon-notch-fallback {
+  background-color: rgba(3, 4, 7, 0.98);
+  border: 1px solid rgba(220, 228, 245, 0.14);
+  border-top-width: 0;
+  border-radius: 0 0 15px 15px;
+}
+
+.dynnamon-content {
+  padding: 0 8px;
+  spacing: 4px;
+  background-color: transparent;
+}
+
+.dynnamon-system-monitor-content { spacing: 8px; padding: 6px 2px; }
+.dynnamon-monitor-row { spacing: 3px; }
+
+.dynnamon-top-row {
+  min-height: 0;
+  spacing: 8px;
+}
+
+.dynnamon-expanded .dynnamon-content {
+  padding: 2px 12px 6px;
+  spacing: 2px;
+}
+
+.dynnamon-detail-content { spacing: 4px; }
+
+.dynnamon-status-columns { spacing: 12px; }
+.dynnamon-status-column { spacing: 5px; min-width: 0; }
+.dynnamon-status-right { min-width: 78px; spacing: 12px; padding-top: 18px; }
+.dynnamon-vertical-control { spacing: 0; min-width: 22px; }
+.dynnamon-vertical-control-icon { margin-top: 0; }
+
+.dynnamon-expanded .dynnamon-top-row {
+  min-height: 24px;
+}
+
+.dynnamon-media-expanded .dynnamon-content,
+.dynnamon-media-expanded .dynnamon-details {
+  padding: 0;
+  spacing: 0;
+}
+
+.dynnamon-page-title {
+  color: rgba(245, 246, 250, 0.52);
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.dynnamon-clock {
+  color: #f8f8fa;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.dynnamon-timer-bubble {
+  padding: 2px 6px;
+  background-color: transparent;
+}
+
+.dynnamon-timer-content {
+  spacing: 3px;
+}
+
+.dynnamon-timer-mode-row,
+.dynnamon-timer-controls {
+  spacing: 4px;
+}
+
+.dynnamon-timer-mode-button {
+  min-height: 21px;
+  padding: 1px 7px;
+  border-radius: 6px;
+  color: rgba(245, 246, 250, 0.65);
+  background-color: rgba(255, 255, 255, 0.055);
+  font-size: 9px;
+}
+
+.dynnamon-timer-mode-active {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.17);
+}
+
+.dynnamon-timer-adjust,
+.dynnamon-timer-action {
+  min-width: 27px;
+  min-height: 25px;
+  padding: 0 5px;
+  border-radius: 6px;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  font-size: 9px;
+}
+
+.dynnamon-timer-action {
+  min-width: 43px;
+}
+
+.dynnamon-timer-time {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.dynnamon-compact-info {
+  max-width: none;
+  spacing: 7px;
+  color: rgba(244, 245, 249, 0.9);
+  font-size: 10px;
+  text-align: center;
+}
+
+.dynnamon-compact-mode-label {
+  color: rgba(244, 245, 249, 0.9);
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.dynnamon-mini-icon,
+.dynnamon-control-icon {
+  color: rgba(245, 246, 250, 0.88);
+}
+
+.dynnamon-xapp-button {
+  padding: 1px 2px;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.dynnamon-xapp-button:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.dynnamon-xapp-icon-bin {
+  padding: 0;
+}
+
+.dynnamon-details {
+  padding: 0;
+  background-color: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.dynnamon-detail-content {
+  spacing: 6px;
+  background-color: transparent;
+}
+
+.dynnamon-detail-title {
+  color: #fafafd;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.dynnamon-detail-line {
+  color: rgba(245, 246, 250, 0.88);
+  font-size: 10px;
+}
+
+.dynnamon-secondary-text {
+  color: rgba(229, 232, 240, 0.68);
+  font-size: 9px;
+}
+
+.dynnamon-notification-body {
+  max-height: 40px;
+}
+
+/* Calendar */
+.dynnamon-calendar-row {
+  spacing: 10px;
+}
+
+.dynnamon-native-calendar {
+  min-width: 220px;
+  padding: 0 4px;
+  spacing: 1px;
+  color: #f5f5f7;
+}
+
+.dynnamon-native-calendar .calendar-day-base {
+  min-width: 25px;
+  min-height: 23px;
+  color: rgba(245, 246, 250, 0.88);
+  border-radius: 7px;
+}
+
+.dynnamon-native-calendar .calendar-day-heading {
+  color: rgba(245, 246, 250, 0.46);
+  font-size: 9px;
+}
+
+.dynnamon-native-calendar .calendar-month-label {
+  color: #fafafd;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.dynnamon-native-calendar .calendar-day-base.calendar-day-top {
+  min-height: 19px;
+}
+
+.dynnamon-native-calendar .calendar-today {
+  background-color: rgba(255, 255, 255, 0.19);
+  color: #ffffff;
+  border-radius: 7px;
+}
+
+.dynnamon-native-calendar .calendar-day-base:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.dynnamon-agenda {
+  min-width: 160px;
+  spacing: 6px;
+  padding: 2px 0;
+}
+
+.dynnamon-agenda-title {
+  color: rgba(245, 246, 250, 0.52);
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.dynnamon-agenda-scroll {
+  min-height: 170px;
+}
+
+.dynnamon-agenda-rows {
+  spacing: 6px;
+}
+
+.dynnamon-agenda-event {
+  spacing: 2px;
+  padding: 5px 7px;
+  border-radius: 7px;
+  background-color: rgba(255, 255, 255, 0.07);
+}
+
+.dynnamon-agenda-event-past .dynnamon-agenda-time {
+  color: rgba(185, 190, 200, 0.48);
+}
+
+.dynnamon-agenda-event-past .dynnamon-agenda-summary {
+  color: rgba(185, 190, 200, 0.56);
+}
+
+.dynnamon-agenda-event-next {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.dynnamon-agenda-time {
+  color: rgba(245, 246, 250, 0.56);
+  font-size: 9px;
+}
+
+.dynnamon-agenda-summary,
+.dynnamon-agenda-empty {
+  color: rgba(245, 246, 250, 0.88);
+  font-size: 10px;
+}
+
+/* System / Menu */
+.dynnamon-user-row {
+  spacing: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dynnamon-user-info {
+  spacing: 7px;
+}
+
+.dynnamon-user-icon {
+  color: rgba(245, 246, 250, 0.9);
+}
+
+.dynnamon-user-name {
+  color: #fafafd;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.dynnamon-battery-inline {
+  spacing: 4px;
+}
+
+.dynnamon-session-actions {
+  spacing: 5px;
+}
+
+.dynnamon-session-button {
+  min-height: 22px;
+  padding: 0 7px;
+  color: rgba(245, 246, 250, 0.86);
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.dynnamon-session-button:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.dynnamon-session-content {
+  spacing: 4px;
+}
+
+.dynnamon-session-label {
+  font-size: 9px;
+}
+
+.dynnamon-confirm-box {
+  spacing: 6px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.dynnamon-confirm-label {
+  color: #fafafd;
+  font-size: 10px;
+}
+
+.dynnamon-confirm-cancel,
+.dynnamon-confirm-accept {
+  min-height: 20px;
+  padding: 0 8px;
+  font-size: 9px;
+  border-radius: 6px;
+  color: #ffffff;
+}
+
+.dynnamon-confirm-cancel {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.dynnamon-confirm-cancel:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+.dynnamon-confirm-accept {
+  background-color: rgba(215, 72, 72, 0.72);
+}
+
+.dynnamon-confirm-accept:hover {
+  background-color: rgba(235, 82, 82, 0.9);
+}
+
+.dynnamon-toggle-row {
+  spacing: 8px;
+}
+
+.dynnamon-toggle-grid {
+  spacing: 8px;
+}
+
+.dynnamon-toggle-card {
+  min-height: 26px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.075);
+}
+
+.dynnamon-toggle-card.dynnamon-toggle-on {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.dynnamon-toggle-main {
+  padding: 0 6px;
+  min-height: 26px;
+  color: rgba(245, 246, 250, 0.9);
+  border-radius: 8px 0 0 8px;
+  background-color: transparent;
+}
+
+.dynnamon-toggle-main:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.dynnamon-toggle-chevron {
+  min-width: 20px;
+  min-height: 26px;
+  padding: 0 5px;
+  border-radius: 0 8px 8px 0;
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.dynnamon-toggle-chevron:hover,
+.dynnamon-chevron-open {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.dynnamon-toggle-content {
+  spacing: 4px;
+}
+
+.dynnamon-toggle-label {
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.dynnamon-control-row {
+  spacing: 6px;
+}
+
+.dynnamon-icon-button {
+  padding: 2px;
+  border-radius: 5px;
+  background-color: transparent;
+}
+
+.dynnamon-icon-button:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.dynnamon-control-label {
+  width: 60px;
+  color: rgba(245, 246, 250, 0.84);
+  font-size: 9px;
+}
+
+.dynnamon-slider-value {
+  width: 34px;
+  color: rgba(245, 246, 250, 0.65);
+  font-size: 9px;
+  text-align: right;
+}
+
+.dynnamon-slider {
+  min-height: 18px;
+  min-width: 90px;
+  -slider-height: 3px;
+  -slider-handle-radius: 6px;
+  -slider-background-color: rgba(255, 255, 255, 0.2);
+  -slider-active-background-color: rgba(255, 255, 255, 0.86);
+  -slider-border-color: rgba(255, 255, 255, 0.14);
+  -slider-active-border-color: rgba(255, 255, 255, 0.28);
+}
+
+.dynnamon-main-controls { spacing: 10px; }
+.dynnamon-control-row-compact { spacing: 1px; }
+.dynnamon-control-row-compact .dynnamon-control-label { width: 46px; }
+.dynnamon-control-row-compact .dynnamon-slider { min-width: 0; }
+
+.dynnamon-system-section {
+  spacing: 4px;
+  padding: 5px 7px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.045);
+}
+
+.dynnamon-mini-action {
+  min-height: 18px;
+  padding: 0 6px;
+  font-size: 8px;
+  border-radius: 5px;
+  color: rgba(245, 246, 250, 0.84);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.dynnamon-mini-action:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.dynnamon-list-button {
+  min-height: 23px;
+  padding: 2px 6px;
+  color: rgba(245, 246, 250, 0.88);
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.dynnamon-list-button:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.dynnamon-list-button-content {
+  spacing: 6px;
+}
+
+.dynnamon-list-label {
+  color: rgba(245, 246, 250, 0.9);
+  font-size: 9px;
+}
+
+.dynnamon-list-strength {
+  color: rgba(245, 246, 250, 0.6);
+  font-size: 8px;
+}
+
+.dynnamon-xapp-row {
+  spacing: 6px;
+  padding: 3px 7px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.045);
+}
+
+/* Media */
+/* Notifications */
+.dynnamon-notification-item {
+  spacing: 6px;
+  padding: 6px 7px;
+  border-radius: 7px;
+  background-color: rgba(255, 255, 255, 0.045);
+}
+
+.dynnamon-notification-item + .dynnamon-notification-item {
+  margin-top: 4px;
+}
+
+.dynnamon-notification-app {
+  color: rgba(245, 246, 250, 0.5);
+  font-size: 8px;
+  font-weight: bold;
+}
+
+.dynnamon-notification-title {
+  color: #fafafd;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.dynnamon-notification-body {
+  color: rgba(245, 246, 250, 0.8);
+  font-size: 9.5px;
+  line-height: 1.25;
+}
+
+/* Media */
+.dynnamon-media-overlay {
+  background-color: transparent;
+}
+
+.dynnamon-media-content {
+  padding: 8px 14px;
+  spacing: 4px;
+}
+
+.dynnamon-media-artwork-region {
+  border-radius: 12px;
+  background-color: transparent;
+}
+
+.dynnamon-media-info-column {
+  background-color: transparent;
+}
+
+.dynnamon-media-info-content {
+  padding: 14px 18px;
+  spacing: 9px;
+}
+
+.dynnamon-media-meta {
+  spacing: 1px;
+}
+
+.dynnamon-media-title {
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: bold;
+  text-align: left;
+  text-shadow: 0 0 2px #000, 0 1px 5px rgba(0, 0, 0, 0.98);
+}
+
+.dynnamon-media-artist {
+  color: rgba(245, 246, 250, 0.78);
+  font-size: 14px;
+  text-align: left;
+  text-shadow: 0 0 2px #000, 0 1px 5px rgba(0, 0, 0, 0.98);
+}
+
+.dynnamon-media-lyrics {
+  max-height: 18px;
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 12px;
+  text-align: left;
+  text-shadow: 0 0 2px #000, 0 1px 5px rgba(0, 0, 0, 0.98);
+}
+
+.dynnamon-media-lyrics-preview {
+  max-height: 42px;
+  color: rgba(255, 255, 255, 0.66);
+  font-size: 11px;
+  text-align: left;
+  text-shadow: 0 0 2px #000, 0 1px 5px rgba(0, 0, 0, 0.98);
+}
+
+.dynnamon-compact-lyrics {
+  spacing: 1px;
+  max-width: 300px;
+}
+
+.dynnamon-mini-artwork {
+  min-width: 18px;
+  min-height: 18px;
+  max-width: 18px;
+  max-height: 18px;
+  border-radius: 5px;
+  background-color: transparent;
+}
+
+.dynnamon-compact-media {
+  padding-left: 7px;
+}
+
+.dynnamon-compact-lyric-current {
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 9px;
+}
+
+.dynnamon-compact-lyric-preview {
+  color: rgba(255, 255, 255, 0.38);
+  font-size: 8px;
+}
+
+.dynnamon-media-controls {
+  spacing: 14px;
+}
+
+.dynnamon-media-button {
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0 3px;
+  color: #ffffff;
+  border-radius: 7px;
+  background-color: rgba(0, 0, 0, 0.28);
+}
+
+.dynnamon-media-button:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+.dynnamon-media-timeline {
+  spacing: 6px;
+}
+
+.dynnamon-media-time {
+  min-width: 28px;
+  color: rgba(245, 246, 250, 0.84);
+  font-size: 11px;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
+}
+
+.dynnamon-media-progress {
+  min-width: 120px;
+  min-height: 14px;
+  -slider-height: 5px;
+  -slider-handle-radius: 7px;
+  -slider-background-color: rgba(255, 255, 255, 0.34);
+  -slider-active-background-color: rgba(255, 255, 255, 0.92);
+  -slider-border-color: rgba(255, 255, 255, 0.16);
+  -slider-active-border-color: rgba(255, 255, 255, 0.24);
+}
+
+.dynnamon-media-progress-snake {
+  -slider-active-background-color: transparent;
+  -slider-handle-radius: 7px;
+  -slider-active-border-color: transparent;
+}
+
+.dynnamon-power-option {
+  min-width: 0;
+  min-height: 28px;
+  padding: 2px 5px;
+  border-radius: 6px;
+  font-size: 10px;
+  color: rgba(245, 246, 250, 0.84);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.dynnamon-power-option:hover,
+.dynnamon-power-option-active {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.19);
+}
+
+.dynnamon-power-options {
+  spacing: 5px;
+  padding-top: 3px;
+}
+
+.dynnamon-power-option-content { spacing: 4px; }
+.dynnamon-power-option-content StLabel { font-size: 8px; }
