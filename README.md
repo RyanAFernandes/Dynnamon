@@ -1,5 +1,18 @@
 # Dynnamon
 
+
+<div align="center">
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Cinnamon](https://img.shields.io/badge/Cinnamon-4A86CF?style=flat-square)
+![AI-assisted Codex](https://img.shields.io/badge/AI--assisted-Codex-000000?style=flat-square&logo=openai&logoColor=white)
+
+</div>
+
 Dynnamon is a Cinnamon 6.6 desktop extension that adds a compact, top-centered
 notch to the desktop panel. It brings the calendar, system controls, media,
 timers, and a lightweight system monitor into one small interface. The Cinnamon
