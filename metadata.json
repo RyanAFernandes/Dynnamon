@@ -3,7 +3,7 @@
   "name": "Dynnamon",
   "description": "A dynamic notch with a calendar, system controls, XApp tray icons, and MPRIS media with synced lyrics",
   "url": "https://github.com/RyanAFernandes/Dynnamon",
-  "version": "0.2.0",
+  "version": "0.1.0",
   "cinnamon-version": ["6.6"],
   "settings-schema": "settings-schema.json"
 }
